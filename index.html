@@ -561,5 +561,14 @@ document.addEventListener('keydown', e => {
 showBest(); updateHUD();
 })();
 </script>
+<script>
+document.addEventListener('click', function (e) {
+  if (e.target.closest('#postBtn')) {
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    window.open('https://lnkd.in/p/ejSPprkm', '_blank');
+  }
+}, true);
+</script>
 </body>
 </html>
